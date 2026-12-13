@@ -1,0 +1,90 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #1e293b;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Flexbox Container */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Feature Cards */
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effect */
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Emoji */
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Card Heading */
+.card h2 {
+    color: #2563eb;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* Card Description */
+.card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
