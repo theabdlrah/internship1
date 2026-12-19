@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Rahman | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">AR.</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" aria-label="Toggle theme">☀️</button>
+                <button id="menuToggle" aria-label="Toggle menu">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="intro">HELLO, I'M</p>
+                <h1>Abdul Rahman</h1>
+                <h2>Computer Science Student & Aspiring Developer</h2>
+
+                <p class="hero-description">
+                    I enjoy building web applications, exploring technology
+                    and turning ideas into useful digital experiences.
+                </p>
+
+                <a href="#projects" class="btn">Explore My Work</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="./assets/profile.jpg"
+                     alt="Abdul Rahman"
+                     class="profile-img">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-content">
+                <p>
+                    I am a Computer Science and Engineering student
+                    interested in full-stack development, software
+                    engineering and emerging technologies.
+
+                    I enjoy learning new tools, solving problems and
+                    building projects that provide practical solutions.
+                </p>
+
+                <h3>My Skills</h3>
+
+                <div class="skills">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>TypeScript</span>
+                    <span>Python</span>
+                    <span>C</span>
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>SQL</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="project-container">
+
+                <div class="project-card">
+                    <h3>OOPS Banner App</h3>
+
+                    <p>
+                        A simple application developed to demonstrate
+                        Object-Oriented Programming concepts through
+                        a practical implementation.
+                    </p>
+
+                    <p class="tech">Technology: Java</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Tic Tac Toe</h3>
+
+                    <p>
+                        A classic Tic Tac Toe game where two players
+                        take turns marking spaces and compete to
+                        complete a winning combination.
+                    </p>
+
+                    <p class="tech">Technology: HTML, CSS, JavaScript</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Contact Me</h2>
+
+            <p class="contact-description">
+                Have a project idea or want to connect? Send me a message.
+            </p>
+
+            <form id="contactForm">
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Abdul Rahman. All rights reserved.</p>
+        <p>Built with HTML, CSS and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
